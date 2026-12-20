@@ -1,0 +1,19 @@
+{
+  "name": "agents-mapping",
+  "version": "1.0.0",
+  "description": "Plan tabanlı, taşınabilir AI çalışma sistemi: kurallar, modüller, denetim ve projelerle senkron.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Oxyth8",
+  "repository": { "type": "git", "url": "git+https://github.com/oxyth8/agents-mapping.git" },
+  "bin": { "agents-mapping": "bin/agents-mapping.mjs" },
+  "exports": {
+    "./plans": { "types": "./lib/plans.d.ts", "default": "./lib/plans.js" },
+    "./settings": { "types": "./lib/settings.d.ts", "default": "./lib/settings.js" },
+    "./check": "./lib/check.mjs",
+    "./sync": "./lib/sync.mjs"
+  },
+  "files": ["bin/", "lib/", "template/", "README.md", "CHANGELOG.md", "LICENSE"],
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "engines": { "node": ">=22" }
+}

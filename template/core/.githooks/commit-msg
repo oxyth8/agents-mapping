@@ -1,0 +1,12 @@
+#!/bin/sh
+# DOSYA KİMLİK BİLGİLERİ
+# @author Oxyth8
+# @path /.githooks/commit-msg
+# @tags #AI #Git
+# @desc Commit mesajını denetler (.agents/modules/git.md): yapay zekâ için "P-XXX: açıklama", kullanıcının elle yaptığı değişiklik için yalnız "o"; pnpm install core.hooksPath ile bağlar.
+
+if head -n 1 "$1" | grep -Eq '^(o|P-[0-9]{3,}: [^ ].*)$'; then
+    exit 0
+fi
+echo "Commit mesajı \"P-XXX: açıklama\" ya da yalnız \"o\" olmalı (.agents/modules/git.md)." >&2
+exit 1

@@ -1,0 +1,6 @@
+# DOSYA KİMLİK BİLGİLERİ
+# @author Oxyth8
+# @path /.gitignore
+# @tags #AgentsMapping
+# @desc Git dışı dosyalar.
+node_modules/
